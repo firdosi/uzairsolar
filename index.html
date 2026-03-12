@@ -1,1 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Techwise - Solar, Electrical, and Kitchen Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .hero-bg {
+            /* Updated background image */
+            background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://peganelectric.com/wp-content/uploads/2024/12/Electrician-for-commercial-and-industrial-facilities-Pegan-Electric4.jpeg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .testimonial-bg {
+             background-image: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1556761175-5973dc0f32e7?q=80&w=1932&auto=format&fit=crop');
+             background-size: cover;
+             background-position: center;
+             background-attachment: fixed;
+        }
+        /* Animation for elements fading in on scroll */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-white">
 
+    <!-- Header -->
+    <header class="bg-black/80 backdrop-blur-sm sticky top-0 z-50 shadow-lg">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <div class="bg-orange-500 p-2 rounded-full">
+                    <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path></svg>
+                </div>
+                <div>
+                    <h1 class="text-2xl font-bold text-white tracking-wider">TECHWISE</h1>
+                    <p class="text-xs text-gray-400">Firdosi.Store</p>
+                </div>
+            </div>
+            <nav class="hidden md:flex space-x-8 items-center">
+                <a href="#services" class="text-gray-300 hover:text-orange-500 transition duration-300">Services</a>
+                <!-- Removed Gallery Link -->
+                <a href="#about" class="text-gray-300 hover:text-orange-500 transition duration-300">About Us</a>
+                <a href="#contact" class="text-gray-300 hover:text-orange-500 transition duration-300">Contact</a>
+                <a href="https://wa.me/923126535563" target="_blank" class="bg-orange-500 hover:bg-orange-600 text-white font-bold py-2 px-4 rounded-lg transition duration-300">Get a Quote</a>
+            </nav>
+            <button id="mobile-menu-button" class="md:hidden text-white">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pt-2 pb-4">
+            <a href="#services" class="block py-2 text-gray-300 hover:text-orange-500">Services</a>
+            <!-- Removed Gallery Link -->
+            <a href="#about" class="block py-2 text-gray-300 hover:text-orange-500">About Us</a>
+            <a href="#contact" class="block py-2 text-gray-300 hover:text-orange-500">Contact</a>
+            <a href="https://wa.me/923126535563" target="_blank" class="block mt-2 text-center bg-orange-500 hover:bg-orange-600 text-white font-bold py-2 px-4 rounded-lg">Get a Quote</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-bg text-white text-center py-24 md:py-40">
+            <div class="container mx-auto px-6">
+                <h2 class="text-4xl md:text-6xl font-extrabold leading-tight mb-4 drop-shadow-lg">Honest & Dependable Service</h2>
+                <p class="text-lg md:text-xl text-gray-200 mb-8 max-w-3xl mx-auto drop-shadow-md">Your Trust Is Our Worth. We provide trustworthy, affordable, and professional solutions for all your electrical, solar, and kitchen equipment needs.</p>
+                <a href="#contact" class="bg-orange-500 hover:bg-orange-600 text-white font-bold py-3 px-8 rounded-lg text-lg transition duration-300 transform hover:scale-105">Get in Touch</a>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="py-20 bg-gray-800">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16 fade-in">
+                    <h2 class="text-3xl md:text-4xl font-bold text-white">Our Core Services</h2>
+                    <p class="text-gray-400 mt-2 max-w-2xl mx-auto">Comprehensive solutions for commercial and residential needs, delivered with professionalism and care.</p>
+                </div>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    
+                    <!-- Card 1: Solar & Electrical -->
+                    <div class="bg-gray-900 rounded-lg overflow-hidden shadow-xl transform hover:-translate-y-2 transition duration-300 fade-in">
+                        <img src="https://www.doiselectrical.com.au/wp-content/uploads/Dois-Electrical-Solar-02.jpeg" onerror="this.onerror=null;this.src='https://placehold.co/600x400/1A202C/FFA500?text=Solar+Panels';" alt="Solar Panel Installation" class="w-full h-56 object-cover">
+                        <div class="p-8">
+                            <h3 class="text-2xl font-bold mb-3 text-white">Solar & Electrical Solutions</h3>
+                            <p class="text-gray-400">Expert solar panel installations and comprehensive electrical repairs. We ensure your energy systems are efficient, safe, and reliable.</p>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Commercial Kitchen -->
+                    <div class="bg-gray-900 rounded-lg overflow-hidden shadow-xl transform hover:-translate-y-2 transition duration-300 fade-in" style="transition-delay: 100ms;">
+                        <img src="https://i0.wp.com/hriusa.com/wp-content/uploads/2024/03/Photo-Apr-29-8-35-03-AM.webp?fit=1200%2C900&ssl=1" onerror="this.onerror=null;this.src='https://placehold.co/600x400/1A202C/FFA500?text=Kitchen+Equipment';" alt="Commercial Kitchen" class="w-full h-56 object-cover">
+                        <div class="p-8">
+                            <h3 class="text-2xl font-bold mb-3 text-white">Commercial Kitchen Equipment</h3>
+                            <p class="text-gray-400">High-quality sales and service for commercial kitchen and bakery equipment. Build a productive and reliable culinary workspace.</p>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Maintenance & Repair -->
+                    <div class="bg-gray-900 rounded-lg overflow-hidden shadow-xl transform hover:-translate-y-2 transition duration-300 fade-in" style="transition-delay: 200ms;">
+                        <img src="https://5.imimg.com/data5/SELLER/Default/2021/6/JB/OX/PF/110258598/equipment-maintenance-and-repair.png" onerror="this.onerror=null;this.src='https://placehold.co/600x400/1A202C/FFA500?text=Maintenance';" alt="Maintenance Service" class="w-full h-56 object-cover">
+                        <div class="p-8">
+                            <h3 class="text-2xl font-bold mb-3 text-white">Maintenance & Repair</h3>
+                            <p class="text-gray-400">Dependable maintenance and repair services for all your equipment. We minimize downtime and keep your operations running smoothly.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        
+        <!-- Product Gallery Section REMOVED -->
+
+        <!-- About Us Section -->
+        <section id="about" class="py-20 bg-gray-800">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col md:flex-row items-center gap-12">
+                    <div class="md:w-1/2 fade-in">
+                        <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Trustworthy. Affordable. Professional.</h2>
+                        <p class="text-gray-400 mb-4">At Techwise, we are committed to providing top-tier services that build lasting relationships. Our foundation is built on trust and dependability, ensuring every client receives the honest, high-quality service they deserve.</p>
+                        <p class="text-gray-400 mb-6">With years of experience, our team of experts is dedicated to delivering excellence and ensuring complete customer satisfaction. Your trust is not just our slogan; it's our most valuable asset.</p>
+                        <ul class="space-y-3">
+                            <li class="flex items-start"><i class="fas fa-check-circle text-orange-500 mt-1 mr-3"></i><span><strong class="text-white">Expert Technicians:</strong> Highly skilled and certified professionals.</span></li>
+                            <li class="flex items-start"><i class="fas fa-check-circle text-orange-500 mt-1 mr-3"></i><span><strong class="text-white">Quality Guarantee:</strong> We use top-grade materials and equipment.</span></li>
+                            <li class="flex items-start"><i class="fas fa-check-circle text-orange-500 mt-1 mr-3"></i><span><strong class="text-white">Customer First:</strong> Your satisfaction is our ultimate priority.</span></li>
+                        </ul>
+                    </div>
+                    <div class="md:w-1/2 fade-in" style="transition-delay: 100ms;">
+                        <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?q=80&w=1769&auto=format&fit=crop" onerror="this.onerror=null;this.src='https://placehold.co/600x400/1A202C/FFA500?text=Our+Team';" alt="Techwise Team" class="rounded-lg shadow-2xl">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonial-bg py-20">
+            <div class="container mx-auto px-6 text-center">
+                 <h2 class="text-3xl md:text-4xl font-bold text-white mb-4 fade-in">What Our Clients Say</h2>
+                 <p class="text-gray-300 mb-12 max-w-2xl mx-auto fade-in">We are proud to have earned the trust of businesses and homeowners across the region.</p>
+                 <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                     <div class="bg-black/50 backdrop-blur-sm p-8 rounded-lg text-left fade-in">
+                         <p class="text-gray-300 mb-4">"Techwise handled our entire commercial kitchen setup. Their team was professional, efficient, and the equipment is top-notch. Highly recommended for any restaurant owner."</p>
+                         <div class="flex items-center">
+                             <i class="fas fa-star text-orange-500"></i><i class="fas fa-star text-orange-500"></i><i class="fas fa-star text-orange-500"></i><i class="fas fa-star text-orange-500"></i><i class="fas fa-star text-orange-500"></i>
+                             <p class="ml-4 font-bold text-white">- A. Khan, Restaurant Owner</p>
+                         </div>
+                     </div>
+                     <div class="bg-black/50 backdrop-blur-sm p-8 rounded-lg text-left fade-in" style="transition-delay: 100ms;">
+                         <p class="text-gray-300 mb-4">"The solar panel installation was seamless from start to finish. The team was knowledgeable and answered all my questions. We're already seeing a huge drop in our electricity bills."</p>
+                         <div class="flex items-center">
+                             <i class="fas fa-star text-orange-500"></i><i class="fas fa-star text-orange-500"></i><i class="fas fa-star text-orange-500"></i><i class="fas fa-star text-orange-500"></i><i class="fas fa-star text-orange-500"></i>
+                             <p class="ml-4 font-bold text-white">- S. Ahmed, Homeowner</p>
+                         </div>
+                     </div>
+                 </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-20 bg-gray-900">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12 fade-in">
+                    <h2 class="text-3xl md:text-4xl font-bold text-white">Contact Our Experts</h2>
+                    <p class="text-gray-400 mt-2">Ready to start your next project? We're here to help.</p>
+                </div>
+                <div class="max-w-4xl mx-auto bg-gray-800 p-8 rounded-lg shadow-lg fade-in">
+                    <div class="grid md:grid-cols-2 gap-8 text-center">
+                        <div>
+                            <h3 class="text-2xl font-bold text-white mb-4">Hammad Elahi</h3>
+                            <div class="space-y-3">
+                                <a href="tel:0312-6535563" class="flex items-center justify-center space-x-3 text-gray-300 hover:text-orange-500 transition-colors duration-300">
+                                    <i class="fas fa-phone"></i>
+                                    <span>0312-6535563</span>
+                                </a>
+                                <a href="tel:0304-0414519" class="flex items-center justify-center space-x-3 text-gray-300 hover:text-orange-500 transition-colors duration-300">
+                                    <i class="fas fa-mobile-alt"></i>
+                                    <span>0304-0414519</span>
+                                </a>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold text-white mb-4">Abdul Rehman</h3>
+                            <div class="space-y-3">
+                                <a href="tel:0304-1458400" class="flex items-center justify-center space-x-3 text-gray-300 hover:text-orange-500 transition-colors duration-300">
+                                    <i class="fas fa-phone"></i>
+                                    <span>0304-1458400</span>
+                                </a>
+                                <a href="tel:0334-1458400" class="flex items-center justify-center space-x-3 text-gray-300 hover:text-orange-500 transition-colors duration-300">
+                                    <i class="fas fa-mobile-alt"></i>
+                                    <span>0334-1458400</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-black text-gray-400 py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2025 Techwise | Firdosi.Store. All Rights Reserved.</p>
+            <p class="text-sm mt-2">Professional Solutions You Can Trust.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/923126535563" target="_blank" class="fixed bottom-6 right-6 bg-green-500 hover:bg-green-600 text-white p-4 rounded-full shadow-lg transition-transform transform hover:scale-110">
+        <i class="fab fa-whatsapp fa-2x"></i>
+    </a>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Scroll animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, {
+            threshold: 0.1
+        });
+
+        const fadeIns = document.querySelectorAll('.fade-in');
+        fadeIns.forEach(el => observer.observe(el));
+    </script>
+
+</body>
+</html>
